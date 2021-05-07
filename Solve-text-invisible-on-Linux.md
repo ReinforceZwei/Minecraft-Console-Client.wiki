@@ -20,4 +20,6 @@ If you are using putty to ssh in your Linux machine and encountered issue like [
 
 ![image](https://user-images.githubusercontent.com/39955851/117407198-cbfc2800-af40-11eb-8d64-042df65ba8f6.png)
 
-7. Every time you launch putty, the above setting will be applied
+7. And you are done
+
+8. Every time you launch putty, the above setting will be applied for you
